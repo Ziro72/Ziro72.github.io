@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GuitarDrawer - app for authors of guitar tutorials</title>
+  <link rel="stylesheet" href="./styles/normalize.css">
+  <link rel="stylesheet" href="./styles/main_content.css">
+  <link rel="stylesheet" href="./styles/popup_content.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="logo logo_place_header">GuitarDrawer</div>
+      <nav class="menu">
+        <a class="menu__link" href="#gallery">Gallery</a>
+        <a class="menu__link" href="#about">About</a>
+        <a class="menu__link" href="#countdown">Countdown</a>
+        <a class="menu__link" href="#contacts">Contacts</a>
+      </nav>
+    </header>
+    <main>
+      <section class="description">
+        <div class="description__introduction">
+          <h1 class="description__title">GuitarDrawer</h1>
+          <h2 class="description__subtitle">Make your guitar tutorials much more easier to create and lovely to see!</h2>
+        </div>
+        <p class="description__text">GuitarDrawer is a multifunctional utility for creators of guitar tutorials. If you want to get universal style templates for your videos and spend less time on it, you're in a right place! There is three different instruments: for chords, for tablatures and for arrows. If you already have .gp file of song - you can upload it to our parser.</p>
+      </section>
+      <section id="gallery" class="gallery">
+        <svg class="animated-svg" viewBox="0 0 100 100" width="100" height="100">
+          <circle cx="50" cy="50" r="40" stroke="rgba(255,255,255,0.2)" stroke-width="2" fill="none" />
+          <path class="animated-path" d="M20,50 Q50,20 80,50 Q50,80 20,50" stroke="white" stroke-width="2" fill="none" />
+        </svg>
+        <h1 class="gallery__title">Gallery</h1>
+        <h2 class="gallery__subtitle">User Interface</h2>
+        <div class="images-block images-block_section_ui">
+          <div class="images-block__item" data-id="1">
+            <img class="images-block__image" src="./images/main_widget.png" alt="Main Window">
+          </div>
+          <div class="images-block__item" data-id="2">
+            <img class="images-block__image" src="./images/chords_widget.png" alt="Chords Widget">
+          </div>
+          <div class="images-block__item" data-id="3">
+            <img class="images-block__image" src="./images/arrows_widget.png" alt="Arrows Widget">
+          </div>
+          <div class="images-block__item" data-id="4">
+            <img class="images-block__image" src="./images/tabs_widget.png" alt="Tablatures Widget">
+          </div>
+        </div>
+        <h2 class="gallery__subtitle">Examples of Usage</h2>
+        <div class="images-block images-block_section_examples">
+          <div class="images-block__item" data-id="5">
+            <img class="images-block__image" src="./images/chords_example.png" alt="Chords Examples">
+          </div>
+          <div class="images-block__item" data-id="6">
+            <img class="images-block__image" src="./images/arrows_example.png" alt="Arrows Examples">
+          </div>
+          <div class="images-block__item" data-id="7">
+            <img class="images-block__image" src="./images/tabs_example.png" alt="Tablatures Examples">
+          </div>
+        </div>
+      </section>
+      <section id="about" class="about">
+        <h1 class="about__title">About</h1>
+        <p class="about__text">The project is being developed by an initiative group of students from MIPT with the support of the GuitarUp music channel. The team is currently transferring the program code from Python to C++ due to the former's lack of performance and Python's inability to create optimized applications. We are planning to release it in August 2026 and are developing a monetization strategy that would be convenient for everyone. If you want to support the project, become a tester for the project or suggest your ideas, please contact us using the contact form below.</p>
+      </section>
+      <section id="countdown" class="countdown">
+        <h1 class="countdown__title">Countdown to release</h1>
+        <div class="countdown-timer">
+          <div class="countdown-timer__item">
+            <span class="countdown-timer__digits" id="days">00</span>
+            <span class="countdown-timer__label">Days</span>
+          </div>
+          <div class="countdown-timer__item">
+            <span class="countdown-timer__digits" id="hours">00</span>
+            <span class="countdown-timer__label">Hours</span>
+          </div>
+          <div class="countdown-timer__item">
+            <span class="countdown-timer__digits" id="minutes">00</span>
+            <span class="countdown-timer__label">Minutes</span>
+          </div>
+          <div class="countdown-timer__item">
+            <span class="countdown-timer__digits" id="seconds">00</span>
+            <span class="countdown-timer__label">Seconds</span>
+          </div>
+        </div>
+      </section>
+      <section id="contacts" class="contacts">
+        <div class="contacts-info">
+          <h1 class="contacts-info__title">Contacts</h1>
+          <p class="contacts-info__text">Please contact us if you have any questions or suggestions.</p>
+        </div>
+        <button class="contact-button contact-button_place_contacts" id="openContactButton">Contact</button>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__column footer__column_content_info">
+        <div class="logo logo_place_footer">GuitarDrawer</div>
+        <p class="footer__author">&copy; Khmelev Maxim</p>
+      </div>
+      <div class="footer__column footer__column_content_social">
+          <h1 class="footer__column-heading">Links</h1>
+          <div class="footer__column-links">
+            <a class="footer__column-link" href="https://www.youtube.com/@Guitar_Up"><img class="footer__social-icon" src="./images/youtube.png" alt="logo">Youtube</a>
+            <a class="footer__column-link" href="#"><img class="footer__social-icon" src="./images/telegram.png" alt="logo">Telegram</a>
+            <a class="footer__column-link" href="https://github.com/Ziro72/GuitarUp"><img class="footer__social-icon" src="./images/github.png" alt="logo">GitHub</a>
+          </div>
+        </div>
+    </footer>
+    <div class="popup" id="galleryPopup">
+      <div class="popup-content popup-content_type_gallery">
+        <button class="popup-content__close-button popup-content__close-button_place_form" id="closeGalleryButton">&times;</button>
+        <button class="popup-content__navigation-button" id="prevButton">&lt;</button>
+        <div class="popup-content__image-container">
+          <img class="popup-content__image" src="" alt="Увеличенное изображение" id="popupImage">
+        </div>
+        <button class="popup-content__navigation-button" id="nextButton">&gt;</button>
+      </div>
+    </div>
+    <div class="popup" id="contactFormPopup">
+      <div class="popup-content popup-content_type_form">
+        <button class="popup-content__close-button popup-content__close-button_place_form" id="closeFormButton">&times;</button>
+        <h1 class="popup-content__title">Contact form</h1>
+        <form class="contact-form" id="contactForm">
+          <div class="contact-form__box">
+            <label class="contact-form__label" for="name">Name:</label>
+            <input class="contact-form__input" type="text" id="name" name="name" required>
+            <span class="contact-form__error-message" id="nameError"></span>
+          </div>
+          <div class="contact-form__box">
+            <label class="contact-form__label" for="email">Email:</label>
+            <input class="contact-form__input" type="email" id="email" name="email" required>
+            <span class="contact-form__error-message" id="emailError"></span>
+          </div>
+          <div class="contact-form__box">
+            <label class="contact-form__label" for="phone">Phone number:</label>
+            <input class="contact-form__input" type="tel" id="phone" name="phone" required>
+            <span class="contact-form__error-message" id="phoneError"></span>
+          </div>
+          <div class="contact-form__box">
+            <label class="contact-form__label" for="message">Message:</label>
+            <textarea class="contact-form__textarea" id="message" name="message" required></textarea>
+            <span class="contact-form__error-message" id="messageError"></span>
+          </div>
+          <button type="submit" class="contact-form__submit-button" id="submitButton">Send</button>
+        </form>
+      </div>
+    </div>
+    <div class="popup" id="timedPopup">
+      <div class="popup-content popup-content_type_timed">
+        <button class="popup-content__close-button popup-content__close-button_place_timed" id="closeTimedButton">&times;</button>
+        <h1 class="popup-content__title">Notification!</h1>
+        <p class="popup-content__text">At the moment the site has no backend part, therefore the form does not work correctly. Please contact us by mail makhmella@gmail.com.</p>
+        <button class="popup-content__accept-button" id="acceptButton">Accept</button>
+      </div>
+    </div>
+  </div>
+  <script src="./scripts/countdown.js"></script>
+  <script src="./scripts/contact-form.js"></script>
+  <script src="./scripts/gallery.js"></script>
+  <script src="./scripts/sticky-header.js"></script>
+  <script src="./scripts/timed-popup.js"></script>
+  <script src="./scripts/svg-animation.js"></script>
+</body>
+</html>
