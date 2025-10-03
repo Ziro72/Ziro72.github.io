@@ -30,7 +30,7 @@ function validateName() {
 }
 
 function validateEmail() {
-  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  const emailRegex = /^[a-zA-Z]+@[a-zA-Z]+(\.[a-zA-Z]{2,}){1,}$/;
   if (!emailRegex.test(emailInput.value.trim())) {
     emailError.textContent = 'Please enter a valid email address';
     return false;
@@ -78,8 +78,8 @@ openFeedbackButton.addEventListener('click', () => {
 });
 
 closeFormButton.addEventListener('click', closeFeedbackPopup);
-contactFormPopup.addEventListener('click', (e) => {
-  if (e.target === contactFormPopup) {
+contactFormPopup.addEventListener('click', (event) => {
+  if (event.target === contactFormPopup) {
     closeFeedbackPopup();
   }
 });
